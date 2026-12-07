@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f7fa;
+    color: #172033;
+}
+
+h1 {
+    margin: 0 0 12px;
+    color: darkblue;
+}
+
+header, footer {
+    padding: 24px;
+    background: white;
+    border-bottom: 1px solid #dbe2ea;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 24px;
+}
+
+main{
+    display: flex;
+    gap: 20px;
+}
+
+.programming-pic {
+    max-width: 100%;
+    height: auto;
+    
+}
+
+.profile-pic {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+ 
+    main {
+        flex-direction: column;
+    }
+}
+
+section {
+    flex: 3;
+
+}
+
+aside {
+    
+    flex: 1;
+    padding: 15px;
+    background: white;
+
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th,td {
+    padding: 10px;
+}
+
+caption { 
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
